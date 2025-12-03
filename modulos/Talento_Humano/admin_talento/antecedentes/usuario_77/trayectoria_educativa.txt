@@ -1,0 +1,1 @@
+{"id":"687bed2495ea3","institucion":"INSTITUCION DE LAS PAPAS2","titulo":"Profesor matematicasssss","fecha_inicio":"2025-07-23","fecha_fin":"2025-08-08","nivel":"Maestr\u00eda","fecha_registro":"2025-07-19 21:08:38"}

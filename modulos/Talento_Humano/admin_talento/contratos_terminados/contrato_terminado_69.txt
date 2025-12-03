@@ -1,0 +1,12 @@
+=== INFORMACIÓN DE CONTRATO TERMINADO ===
+ID Usuario: 69
+Nombre Completo: 123345 123345 123345 123345
+Tipo Contrato: Terminado (No labora)
+Fecha Contrato: 18-07-2025
+Fecha Culminación: 2025-07-12
+Motivos: Abandono de trabajo
+Observaciones: 123
+Fecha Registro: 2025-07-20 22:45:08
+
+=== FIN DEL REGISTRO ===
+

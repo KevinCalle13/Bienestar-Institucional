@@ -1,0 +1,1 @@
+{"id":"687ec2dfd7a8d","institucion":"INSTITUCION DE LAS PAPAS","nombre":"PELAR PAPAS","tipo_estudio":"","fecha_inicio":"2025-07-08","fecha_fin":"2025-08-09","horas":"12","fecha_registro":"2025-07-22 00:44:47"}

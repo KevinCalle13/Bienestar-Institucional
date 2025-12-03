@@ -1,0 +1,2 @@
+{"id":"687a574cf2219","idioma":"Inglés","habla":"Excelente","lee":"Excelente","escribe":"Excelente","fecha_registro":"2025-07-18 16:16:44"}
+{"id":"687a575a55f32","idioma":"Francés","habla":"Básico","lee":"Básico","escribe":"Básico","fecha_registro":"2025-07-18 16:16:58"}

@@ -1,0 +1,1 @@
+{"id":"687efc096f6a2","institucion":"luis rogerio gonzales","titulo":"Tecnologo Superior Electrico","fecha_inicio":"2025-07-01","fecha_fin":"2025-07-31","nivel":"Tecnológico","fecha_registro":"2025-07-22 04:48:41"}

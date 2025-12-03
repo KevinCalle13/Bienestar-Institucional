@@ -1,0 +1,1 @@
+{"id":"687a7366853c9","institucion":"luis rogerio gonzales2","titulo":"Electricidad2","fecha_inicio":"2025-07-01","fecha_fin":"2025-07-01","nivel":"Universitario","fecha_registro":"2025-07-18 21:24:29"}

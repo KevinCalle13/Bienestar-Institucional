@@ -1,0 +1,1 @@
+{"id":"687ec2d27f3f3","idioma":"Español","habla":"Excelente","lee":"Muy Bueno","escribe":"Muy Bueno","fecha_registro":"2025-07-22 00:44:34"}

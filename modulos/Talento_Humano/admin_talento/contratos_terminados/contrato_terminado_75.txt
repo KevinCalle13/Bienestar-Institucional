@@ -1,0 +1,12 @@
+=== INFORMACIÓN DE CONTRATO TERMINADO ===
+ID Usuario: 75
+Nombre Completo: 888 888 888 888
+Tipo Contrato: Terminado (No labora)
+Fecha Contrato: 01-07-2025
+Fecha Culminación: 2025-07-12
+Motivos: Falta de rendimiento
+Observaciones: 1
+Fecha Registro: 2025-07-19 02:45:15
+
+=== FIN DEL REGISTRO ===
+

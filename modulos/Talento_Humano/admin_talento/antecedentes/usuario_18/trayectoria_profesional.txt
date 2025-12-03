@@ -1,0 +1,1 @@
+{"id":"687ec2eb487ab","empresa":"Libelula Soft","municipio":"","ubicacion":"","cargo":"Jefe Maestro","sueldo":"","periodo_academico":"","fecha_inicio":"2025-07-01","fecha_fin":"2025-07-31","descripcion":"123","fecha_registro":"2025-07-22 00:44:59"}

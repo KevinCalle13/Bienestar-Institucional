@@ -1,0 +1,1 @@
+{"id":"687bed5452fde","idioma":"Chino","habla":"Muy Bueno","lee":"Excelente","escribe":"Bueno","fecha_registro":"2025-07-19 21:09:08"}

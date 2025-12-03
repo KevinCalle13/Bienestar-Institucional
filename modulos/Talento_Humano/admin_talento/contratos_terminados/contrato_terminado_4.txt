@@ -1,0 +1,12 @@
+=== INFORMACIÓN DE CONTRATO TERMINADO ===
+ID Usuario: 4
+Nombre Completo: pruebadefi pruebadefi pruebadefi pruebadefi
+Tipo Contrato: Terminado (No labora)
+Fecha Contrato: 07-01-2025
+Fecha Culminación: 2025-01-07
+Motivos: Reestructuración de la empresa
+Observaciones: 123
+Fecha Registro: 2025-07-21 22:44:07
+
+=== FIN DEL REGISTRO ===
+

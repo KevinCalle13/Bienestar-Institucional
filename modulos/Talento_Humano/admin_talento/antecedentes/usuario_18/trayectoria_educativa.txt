@@ -1,0 +1,1 @@
+{"id":"687ec2cc6dc39","institucion":"INSTITUCION DE LAS PAPAS","titulo":"Electricidad","fecha_inicio":"2025-07-01","fecha_fin":"2025-07-01","nivel":"Maestría","fecha_registro":"2025-07-22 00:44:28"}

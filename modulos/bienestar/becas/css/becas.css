@@ -1,0 +1,168 @@
+.beca-card {
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.beca-header {
+    background-color: #f8f9fa;
+    padding: 15px;
+    border-bottom: 1px solid #e0e0e0;
+    border-radius: 8px 8px 0 0;
+}
+
+.beca-body {
+    padding: 20px;
+}
+
+.beca-footer {
+    background-color: #f8f9fa;
+    padding: 15px;
+    border-top: 1px solid #e0e0e0;
+    border-radius: 0 0 8px 8px;
+}
+
+.estado-badge {
+    padding: 5px 10px;
+    border-radius: 15px;
+    font-size: 0.9em;
+    font-weight: 500;
+}
+
+.estado-pendiente {
+    background-color: #ffd700;
+    color: #000;
+}
+
+.estado-aprobada {
+    background-color: #28a745;
+    color: #fff;
+}
+
+.estado-rechazada {
+    background-color: #dc3545;
+    color: #fff;
+}
+
+.estado-finalizada {
+    background-color: #6c757d;
+    color: #fff;
+}
+
+.estado-baja {
+    background-color: #dc3545;
+    color: #fff;
+}
+
+.btn-accion {
+    margin: 0 5px;
+}
+
+.observaciones-textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+.archivo-link {
+    color: #007bff;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.archivo-link:hover {
+    text-decoration: underline;
+    color: #0056b3;
+}
+
+.info-label {
+    font-weight: 600;
+    color: #495057;
+}
+
+.info-value {
+    color: #212529;
+}
+
+.filtros-container {
+    background-color: #f8f9fa;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.filtros-container select {
+    max-width: 200px;
+}
+
+.datos-estudiante {
+    background-color: #e9ecef;
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 15px;
+}
+
+.datos-estudiante p {
+    margin-bottom: 5px;
+}
+
+.timeline {
+    position: relative;
+    padding: 20px 0;
+}
+
+.timeline-item {
+    position: relative;
+    padding-left: 40px;
+    margin-bottom: 15px;
+}
+
+.timeline-item::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 2px;
+    height: 100%;
+    background-color: #dee2e6;
+}
+
+.timeline-item::after {
+    content: '';
+    position: absolute;
+    left: -4px;
+    top: 0;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: #007bff;
+}
+
+.timeline-date {
+    font-size: 0.85em;
+    color: #6c757d;
+    margin-bottom: 5px;
+}
+
+.timeline-content {
+    background-color: #fff;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #dee2e6;
+}
+
+@media (max-width: 768px) {
+    .btn-accion {
+        margin: 5px 0;
+        display: block;
+        width: 100%;
+    }
+    
+    .filtros-container select {
+        width: 100%;
+        max-width: none;
+        margin-bottom: 10px;
+    }
+}

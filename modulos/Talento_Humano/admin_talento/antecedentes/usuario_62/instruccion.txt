@@ -1,0 +1,2 @@
+{"id":"687a577db9b49","institucion":"INSTITUCION DE LAS PAPAS","nombre":"","tipo_estudio":"","fecha_realizacion":"","tiempo_cursado":"","fecha_registro":"2025-07-18 16:17:33"}
+{"id":"687a5a9e89642","institucion":"2","nombre":"","tipo_estudio":"","fecha_realizacion":"","tiempo_cursado":"","fecha_registro":"2025-07-18 16:30:54"}
